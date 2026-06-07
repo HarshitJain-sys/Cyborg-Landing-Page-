@@ -1,7 +1,12 @@
-import CyborgLanding from "./CyborgLanding";
+import React from 'react';
+import CyborgLanding from './components/CyborgLanding';
 
 function App() {
-  return <CyborgLanding />;
+  return (
+    <>
+      <CyborgLanding />
+    </>
+  );
 }
 
 export default App;
