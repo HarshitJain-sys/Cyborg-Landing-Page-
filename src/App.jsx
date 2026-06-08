@@ -1,5 +1,5 @@
 import React from 'react';
-import CyborgLanding from './components/CyborgLanding';
+import CyborgLanding from "./CyborgLanding";
 
 function App() {
   return (
